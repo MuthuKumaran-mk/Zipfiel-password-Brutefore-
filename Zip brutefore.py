@@ -1,16 +1,4 @@
 #!/usr/bin/env python3
-"""
-aes_bruteforce.py
-Try passwords from a wordlist against a pyAesCrypt .aes file (optionally .gz).
-
-Usage:
-  ./aes_bruteforce.py -i web_20250806_120723.zip.aes.gz -w wordlist.txt
-
-Notes:
- - Only use against files you own or have permission to test.
- - This script tries each line in the wordlist (stripped). It treats each line as a password.
- - Stops at first successful password and writes it to found_password.txt
-"""
 import argparse
 import getpass
 import gzip
@@ -146,3 +134,4 @@ def main():
 if __name__ == "__main__":
 
     main()
+
